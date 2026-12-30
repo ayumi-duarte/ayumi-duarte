@@ -14,13 +14,13 @@
 <h3 align="center">🧠 Languages & Technologies</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,py,java" />
+  <img src="https://skillicons.dev/icons?i=c,py,cpp,fastapi" />
 </p>
 
 <h3 align="center">🛠️ Tools & Systems</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,sqlite" />
 </p>
 
 ##
